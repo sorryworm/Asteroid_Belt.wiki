@@ -15,23 +15,23 @@ Processing: Program needs to move asteroids across the x axis at varying speeds.
 Indexed Data Structures: An array/list to declare space for a number of asteroids from asteroid class, a list to declare space for the projectile class
 
 Basic Algorithm of Solution:
-Initialize program
-Declare variables to be used
-Display instructions
-Have player enter a valid player name
-Enable timers to start the game when user presses ‘start’ button
-Move asteroids and aliens across the game panel
-If arrow keys are pressed, move spaceship in corresponding direction
-If space is pressed move projectile across x axis
-If a projectile collides with an asteroid
-  Move asteroid back to right side of the panel
-If an asteroid collides with spaceship
-  Lose 1 life
-  Move asteroid back to right side of the panel
-If asteroid reaches left side of the panel
-  Move asteroid back to the right side of the panel
-  Increase score by 1
-Continue until ‘stop’ menu button is pressed, lives is 0 or score = 100
+Initialize program;
+Declare variables to be used;
+Display instructions;
+Have player enter a valid player name;
+Enable timers to start the game when user presses ‘start’ button;
+Move asteroids and aliens across the game panel;
+If arrow keys are pressed, move spaceship in corresponding direction;
+If space is pressed move projectile across x axis;
+If a projectile collides with an asteroid;
+  Move asteroid back to right side of the panel;
+If an asteroid collides with spaceship;
+  Lose 1 life;
+  Move asteroid back to right side of the panel;
+If asteroid reaches left side of the panel;
+  Move asteroid back to the right side of the panel;
+  Increase score by 1;
+Continue until ‘stop’ menu button is pressed, lives is 0 or score = 100;
 
 
 Classes:
@@ -43,73 +43,73 @@ X = ..
 Y = ..
 Width = ..
 Height = ..
-Put image in asteroid image
-Set new rectangle using x, y, width and height
+Put image in asteroid image.
+Set new rectangle using x, y, width and height.
 
 drawAsteroid(g)
-Set the position of the asteroids
-Draw the asteroids on the panel
+Set the position of the asteroids;
+Draw the asteroids on the panel;
 
 moveAsteroid()
-Set the position of the asteroids
-If an asteroid reaches the left side of the game panel 
- Add 1 to score
-  Place asteroid back to the right side of the game panel
-If spaceship intersects with asteroid
-  Lose 1 life
-   Move asteroid back to right side of game panel
+Set the position of the asteroids;
+If an asteroid reaches the left side of the game panel ;
+ Add 1 to score;
+  Place asteroid back to the right side of the game panel;
+If spaceship intersects with asteroid;
+  Lose 1 life;
+   Move asteroid back to right side of game panel;
 
 
 
 
 
 Spaceship pseudocode:
-Spaceship() //constructor to set properties and initialize the spaceship on form
+Spaceship() //constructor to set properties and initialize the spaceship on form;
 X = ..
 Y = ..
 Width = ..
 Height = ..
-Put image in spaceship
-Set new rectangle using x, y, width and height
+Put image in spaceship;
+Set new rectangle using x, y, width and height;
 
 drawSpaceship(g)
-Set position of spaceship
-Draw the spaceship on panel
+Set position of spaceship;
+Draw the spaceship on panel;
 
 moveSpaceship()
-Set position of spaceship
-If arrow key is pressed
-  If direction is too close to edge of game panel
-   Bounce back in the opposite direction
-  Else move in that direction
+Set position of spaceship;
+If arrow key is pressed;
+  If direction is too close to edge of game panel;
+   Bounce back in the opposite direction;
+  Else move in that direction;
 
 Projectile pseudocode:
-Missile() //constructor to set properties and initialize projectile on form
+Missile() //constructor to set properties and initialize projectile on form;
 X = ..
 Y = ..
 Width = ..
 Height = ..
-Put image in missile
-Set new rectangle using x, y, width and height
+Put image in missile;
+Set new rectangle using x, y, width and height;
 
 drawMissile(g)
-Draw missile on form
-Set position of missile
+Draw missile on form;
+Set position of missile;
 Move missile at a speed of y = ..
 
 Main form pseudocode:
-Form_Initialize
-Display instructions
-Ask for a valid player name
-  If name contains numbers
-   Display error message
-  Else continue
+Form_Initialize;
+Display instructions;
+Ask for a valid player name;
+  If name contains numbers;
+   Display error message;
+  Else continue;
 
 mnuStart_Click
-If pressed
-  Set score to 0
-   Enable timers to animate the classes and start the game
+If pressed;
+  Set score to 0;
+   Enable timers to animate the classes and start the game;
 
 mnuStop_Click
-If pressed
-  Stop timers to halt class animations
+If pressed;
+  Stop timers to halt class animations;
