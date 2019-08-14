@@ -1,0 +1,1 @@
+The first version of the game's GUI made the player enter their name and then pressing a confirm button next to it. 
