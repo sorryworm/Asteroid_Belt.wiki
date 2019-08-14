@@ -15,3 +15,7 @@ Testing Procedures:
 4. When implementing the lives system in game version 1.4, the player could press start again to continue even if they had lost all their lives. This was also fixed in game version 1.6 by locking the start button after the end message displayed.
 
 ![](https://github.com/sorryworm/Asteroid_Belt/blob/Images/Capture.PNG)
+
+5. When the name system was first implemented, you could type in characters other than letters eg. numbers/special characters. This was fixed in game version 1.6 by using regex to check if the characters entered were only letters.
+
+![](https://github.com/sorryworm/Asteroid_Belt/blob/Images/Capture5.PNG)
