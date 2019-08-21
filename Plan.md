@@ -129,4 +129,3 @@ Make sure the if lives are 0 to stop timers and display game over screen
 Make sure that highscores form properly appears  
 Make sure that player's name is entered in highscores when they have scored high enough  
 Make sure that highscores list saves after closing  
-
