@@ -1,1 +1,1 @@
-The first version of the game's GUI made the player enter their name and then pressing a confirm button next to it. 
+The first version of the game's GUI made the player enter their name directly on the game form and then press a confirm button next to it. The confirm button would check if their name only had characters where if they did, it would unlock the start button. If they didn't, it would show an error and keep the start button locked.
